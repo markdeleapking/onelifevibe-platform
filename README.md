@@ -2,7 +2,7 @@
 
 **One account across a network of independent websites, with a gateway that lets AI assistants act on a person's behalf.**
 
-[Live site](https://onelifevibe.com) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://onelifevibe.com) · [Three minute film](https://youtu.be/BFIfedtOuqM) · Built and run by [Mark King](https://markdeleapking.com)
 
 ![OneLifeVibe home page](screenshots/desktop.png)
 
@@ -18,6 +18,12 @@ I run a family of independent products: giving, family organising, job loss supp
 - **Discovery for agents.** `llms.txt`, an MCP server card, Agent Skills discovery files and read-only WebMCP tools on the hub pages, so assistants can find what is available without scraping.
 - **MCP Apps.** Tools can return an interactive panel that renders inside the assistant, built as one self-contained view with no network access of its own.
 - **Connected apps page.** People can see and revoke every app that has access to their account. Revoking is enforced at the gateway.
+
+## Watch it
+
+A three minute film on how one account works across every site.
+
+<a href="https://youtu.be/BFIfedtOuqM"><img src="screenshots/film.jpg" alt="OneLifeVibe film on YouTube" width="640"></a>
 
 ## Architecture
 
