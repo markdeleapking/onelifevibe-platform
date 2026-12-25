@@ -2,7 +2,7 @@
 
 **One account across a network of independent websites, with a gateway that lets AI assistants act on a person's behalf.**
 
-[Live site](https://onelifevibe.com) · [Three minute film](https://youtu.be/BFIfedtOuqM) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://onelifevibe.com) · [Three minute film](https://youtu.be/BFIfedtOuqM) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![OneLifeVibe home page](screenshots/desktop.png)
 
